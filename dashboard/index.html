@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaunchLens — token launch radar</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true"></div>
+    <div>
+      <h1>LaunchLens</h1>
+      <p class="tagline">A token launch radar: protocols that record no token yet, priced like an underwriter would.</p>
+    </div>
+  </div>
+  <div class="meta" id="meta"></div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button data-view="board" class="tab active">Radar board</button>
+  <button data-view="live" class="tab">Live tokens</button>
+  <button data-view="model" class="tab">Model card</button>
+</nav>
+
+<main id="app"></main>
+
+<footer class="foot">
+  <p>Built from one sealed DefiLlama snapshot. A protocol listed here <em>records no token</em> in that snapshot — that is a statement about the data, not a promise that no token exists or will ever launch. Implied values are a model's estimate, not a price, a prediction or financial advice. Farm plans are educational checklists; every protocol carries smart-contract and market risk.</p>
+</footer>
+
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
